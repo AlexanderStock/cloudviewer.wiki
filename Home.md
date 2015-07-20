@@ -13,3 +13,4 @@ The Nagiosinventory is created automatically by the second cloudviewer script wh
 
 The following picture gives you an overview of how cloudviewer is working:
 
+![](http://www.stock-alexander.de/cloudviewer/cloudviewer.jpeg)
