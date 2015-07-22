@@ -1,6 +1,6 @@
 # # List of checks:
 
-Cluster:
+## Cluster:
 
 - Issues:          Searches for all Cluster Issues
 - Alarmstate:      Searches for all Cluster Alarms
@@ -8,7 +8,7 @@ Cluster:
 - DASstate:        Checks "hostMonitoring","admissionControlEnabled","enabled" for given Standardvalues
 - Overallstatus    Checks the Overall status (red,yellow,green)
 
-Host:
+## Host:
 
 - Issues:          Searches for all Host Issues
 - Alarmstate:      Searches for all Host Alarms
@@ -18,4 +18,4 @@ Host:
 - Networkstate:    Checks all configured Networkconections and checks the switchmtu size which can be given as Standardvalue
 - Overallstatus    Checks the Overall status (red,yellow,green)
 
-Datastore:
+## Datastore:
