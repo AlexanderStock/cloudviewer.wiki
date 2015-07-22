@@ -25,5 +25,6 @@ The concept can save you a lot of computing capacity and configuration effort wh
 
 5. Configuration Checks
 
+[Configuration Checks](https://github.com/AlexanderStock/cloudviewer/wiki/Configuration-Checks)
 
 6. Performance Checks
