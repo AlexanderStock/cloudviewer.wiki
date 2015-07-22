@@ -19,3 +19,19 @@
 - Overallstatus    Checks the Overall status (red,yellow,green)
 
 ## Datastore:
+
+- Issues:          Searches for all Datastore Issues
+- Alarmstate:      Searches for all Datastore Alarms
+- Capacity:        Checks the free capacity against given Standardvalues
+- Overallstatus    Checks the Overall status (red,yellow,green)
+
+## VirtualMachines:
+
+- Issues:          Searches for all VM Issues
+- Alarmstate:      Searches for all VM Alarms
+- GuestDisks:      Checks all Guest Disks against Standardvalues
+- GuestConnectionState: Checks the connection state from vCenter view
+- GuestInstallermount: Checks if the Guestinstaller is still mounted
+- GuestSnapshots: Checks the age of Guestsnapshots against a given Standardvalue
+- Overallstatus    Checks the Overall status (red,yellow,green)
+
