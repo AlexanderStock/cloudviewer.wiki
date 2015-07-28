@@ -13,7 +13,9 @@ Installation (a dependencie here is a working nagios installation)
 - Give Nagios user write access: "chown nagios /var/lib/cloudviewer-data/cloudviewer-automated  && chown nagios /var/lib/cloudviewer-data/sessions"
 - Add the cronjob: 
 
-_*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/cloudviewer-data/cloudviewer-automated/ --confdir /var/lib/cloudviewer-data/config/ && chown -R cloudviewer1 /var/lib/cloudviewer-data/ && <YOUR NAGIOS RELOAD COMMAND HERE>_
+_*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/cloudviewer-data/cloudviewer-automated/ --confdir /var/lib/cloudviewer-data/config/ && chown -R cloudviewer1 /var/lib/cloudviewer-data/ && 
+***
+YOUR NAGIOS RELOAD COMMAND HERE_
 
 - Add the cloudviewer folder to your nagios.cfg file:
 
