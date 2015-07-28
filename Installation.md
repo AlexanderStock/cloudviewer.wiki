@@ -14,4 +14,4 @@ Installation
 - Add the data directory to your nagios configuration:
 - Add the cronjob: 
 
-*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/cloudviewer-data/cloudviewer-automated/ --confdir /var/lib/cloudviewer-data/config/ && chown -R cloudviewer1 /var/lib/cloudviewer-data/ && omd reload cloudviewer1 nagios_
+_*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/cloudviewer-data/cloudviewer-automated/ --confdir /var/lib/cloudviewer-data/config/ && chown -R cloudviewer1 /var/lib/cloudviewer-data/ && omd reload cloudviewer1 nagios_
