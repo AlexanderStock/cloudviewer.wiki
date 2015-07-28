@@ -18,3 +18,6 @@ _*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/clou
 - Add the cloudviewer folder to your nagios.cfg file:
 
 _cfg_dir=/var/lib/cloudviewer-data_
+
+- Create your JSON configurations under /var/lib/cloudviewer-data/config
+- Add your vCenter to /var/lib/cloudviewer-data/config
