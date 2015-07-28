@@ -22,7 +22,6 @@ The JSON configuration File
 
 Installation
 
-Configuration Checks
 
 [Configuration Checks](https://github.com/AlexanderStock/cloudviewer/wiki/Configuration-Checks)
 
