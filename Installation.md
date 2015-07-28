@@ -15,3 +15,7 @@ Installation
 - Add the cronjob: 
 
 _*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/cloudviewer-data/cloudviewer-automated/ --confdir /var/lib/cloudviewer-data/config/ && chown -R cloudviewer1 /var/lib/cloudviewer-data/ && omd reload cloudviewer1 nagios_
+
+- Add the cloudviewer folder to your nagios.cfg file:
+
+_cfg_dir=/var/lib/cloudviewer-data_
