@@ -19,5 +19,5 @@ _*/30 * * * *   /var/lib/cloudviewer/cloudviewer-reloader.pl --dir /var/lib/clou
 
 _cfg_dir=/var/lib/cloudviewer-data_
 
-- Create your JSON configurations under /var/lib/cloudviewer-data/config
-- Add your vCenter to /var/lib/cloudviewer-data/config
+- Create your JSON configurations under _/var/lib/cloudviewer-data/config_
+- Add your vCenter to _/var/lib/cloudviewer-data/config_
