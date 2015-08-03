@@ -18,10 +18,10 @@ The following picture gives you an overview of how cloudviewer is working:
 The concept can save you a lot of computing capacity and configuration effort which you would need for other solutions. In my tests a vCenter with 2 Clusters, 128 Hosts, 50 Datastores and 1400 VMs could be queried in under 30 seconds with all needed data.
 
 
-[Installation](https://github.com/AlexanderStock/cloudviewer/wiki/2.-Installation)
+[Installation](https://github.com/AlexanderStock/cloudviewer/wiki/1.-Installation)
 
-[JSON-Configurationfile](https://github.com/AlexanderStock/cloudviewer/wiki/3.-JSON-Configuration-File)
+[JSON-Configurationfile](https://github.com/AlexanderStock/cloudviewer/wiki/2.-JSON-Configuration-File)
 
-[Configuration Checks](https://github.com/AlexanderStock/cloudviewer/wiki/4.-Configuration-Checks)
+[Configuration Checks](https://github.com/AlexanderStock/cloudviewer/wiki/3.-Configuration-Checks)
 
 Performance Checks
